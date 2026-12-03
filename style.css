@@ -1,0 +1,47 @@
+*{
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.tabela{
+    width: 100%;
+    padding: 4px;
+    background-color: aliceblue;
+    border: 1px solid rgb(164, 183, 199);
+}
+
+.tabela th{
+    background-color: purple;
+    color: white;
+    padding: 4px;
+}
+
+.tabela td{
+    border: 1px dashed purple;
+    padding: 4px;
+}
+
+a{
+    background-color: purple;
+    color: white;
+    border-radius: 4px;
+    padding: 7px;
+    text-decoration: none;
+}
+
+a:hover{
+    padding: 9px;
+}
+
+button{
+    background-color: purple;
+    color: white;
+    border-radius: 4px;
+    padding: 7px;
+    text-decoration: none;
+}
+
+button:hover{
+    padding: 9px;
+    cursor: pointer;
+}
